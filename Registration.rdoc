@@ -15,7 +15,7 @@ Register a new user, log him in to request a token, send a welcome tweet and ret
    }
 
 * Response:
-  {
+   {
     "token": "e79fdc58f3d1c48f8759bc5ecd258ce822130723df186207fb5833f516fae6be",
     "status": 200
-  }
+   }
