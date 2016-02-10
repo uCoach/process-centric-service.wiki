@@ -12,4 +12,7 @@ The Process Centric Service is where the logic between different business servic
    c. If some goal has been achieved, send a congratulation tweet [through twitter api]
    d. Return a funny message [through external api] to show to the user
 
-
+* Recurrent goals duplication routine [runs at 00:00 every day]
+   a. Check goals achievement for all the users
+   b. Update the achieved goals
+   c. Clone daily goals
